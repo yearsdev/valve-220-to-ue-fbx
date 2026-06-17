@@ -1,0 +1,15 @@
+# Exporter outputs
+*.fbx
+
+# Sample/source maps (keep these out unless you intend to share them)
+*.map
+
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+
+# Editor / tooling
+.claude/
