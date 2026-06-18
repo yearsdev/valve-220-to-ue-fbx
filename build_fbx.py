@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Banishment - TrenchBroom Valve 220 .map to Unreal FBX exporter.
+TrenchBroom Valve 220 .map to Unreal FBX exporter.
 
 Converts a TrenchBroom Quake 1 .map file (Valve 220 format) into an FBX where
 every worldspawn brush becomes its own mesh, each with its pivot baked to the
@@ -11,7 +11,7 @@ Run headless inside Blender:
 
     blender --background --python build_fbx.py -- <input.map> <output.fbx> [--scale 1.0] [--prefix SM_]
 
-See Banishment_TrenchBroom_to_FBX_Exporter_Spec.md for the full design.
+See TrenchBroom_to_FBX_Exporter_Spec.md for the full design.
 """
 
 import sys

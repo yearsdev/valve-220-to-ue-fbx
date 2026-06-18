@@ -109,7 +109,7 @@ painted individually across the map.
 4. **Export** — one mesh per brush, flat shaded, one shared placeholder material, a
    trivial UV layer, written to FBX.
 
-See [`Banishment_TrenchBroom_to_FBX_Exporter_Spec.md`](Banishment_TrenchBroom_to_FBX_Exporter_Spec.md)
+See [`TrenchBroom_to_FBX_Exporter_Spec.md`](TrenchBroom_to_FBX_Exporter_Spec.md)
 for the full design spec.
 
 ## Scope / non-goals

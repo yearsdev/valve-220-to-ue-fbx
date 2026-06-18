@@ -1,4 +1,4 @@
-# Banishment - TrenchBroom Valve 220 .map to Unreal FBX Exporter
+# TrenchBroom Valve 220 .map to Unreal FBX Exporter
 
 Implementation specification for Claude Code.
 
