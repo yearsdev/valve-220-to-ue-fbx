@@ -37,6 +37,12 @@ cd /path/to/valve-220-to-ue-fbx
 `-b` = `--background`, `-P` = `--python`. Keep the whole command on one line, or
 end each line with a trailing `\` and nothing after it.
 
+> Troubleshooting: a `\` followed by a *space* (instead of a newline) is read by
+> the shell as an escaped space, which gets prepended to the next argument — you'll
+> see `FileNotFoundError: ... ' /path/to.map'` (note the leading space in quotes).
+> The script now `.strip()`s the input/output paths so this no longer breaks, but
+> the real fix is to remove the stray space after `\`.
+
 On completion it prints a summary:
 
 ```

@@ -396,7 +396,9 @@ def parse_args(argv):
         sys.exit("ERROR: usage: blender --background --python build_fbx.py "
                  "-- <input.map> <output.fbx> [--scale 1.0] [--prefix SM_]")
 
-    return positional[0], positional[1], scale, prefix
+    # Strip stray surrounding whitespace (e.g. a path mangled by a "\ "
+    # line-continuation typo) so the file actually opens.
+    return positional[0].strip(), positional[1].strip(), scale, prefix
 
 
 def main():
